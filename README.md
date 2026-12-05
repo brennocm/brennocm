@@ -44,7 +44,7 @@
 <br><br>
 <sub><code>awareness</code></sub><br><a href="https://github.com/FastPhish/prototype"><b>FastPhish</b></a><br><small>Phishing simulation SaaS on GoPhish and Terraform, one server per campaign. <a href="https://prototype-hazel-eight.vercel.app">Site</a>.</small>
 <br><br>
-<sub><code>hackathons</code></sub><br><a href="https://github.com/brennocm/repasse-transparente"><b>repasse-transparente</b></a><br><small>Blocks overpriced school meal purchases using a median of price oracles. UNICEF × Superteam Brasil Ideathon. <a href="https://repasse-transparente.vercel.app">Site</a>.</small><br><br><a href="https://github.com/brasa-br/calendar"><b>brasa</b></a><br><small>25 years of fire in Brazil on one scale, harmonizing MODIS and VIIRS hotspots. NASA Space Apps 2026. <a href="https://brasa-br.github.io/calendar/">Site</a>.</small>
+<sub><code>hackathons</code></sub><br><a href="https://github.com/brennocm/repasse-transparente"><b>repasse-transparente</b></a><br><small>Blocks overpriced school meal purchases using a median of price oracles. UNICEF × Superteam Brasil Ideathon.</small><br><br><a href="https://github.com/brasa-br/calendar"><b>brasa</b></a><br><small>25 years of fire in Brazil on one scale, harmonizing MODIS and VIIRS hotspots. NASA Space Apps 2026. <a href="https://brasa-br.github.io/calendar/">Site</a>.</small>
     </td>
     <td width="50%" valign="top">
 <sub><code>threat intel</code></sub><br><a href="https://github.com/ThreatLinks/ThreatLinks.github.io"><b>ThreatLinks</b></a><br><small>CTI and OSINT tools by discipline, ransomware leak sites and dark web forums, defanged and refreshed daily. <a href="https://threatlinks.github.io/">Site</a>.</small>
