@@ -57,7 +57,7 @@
 <br><br>
 <sub><code>education</code></sub><br><a href="https://github.com/BitEducation/biteducation.github.io"><b>BitEducation</b></a><br><small>Interactive lessons on networks, operating systems and computer architecture. <a href="https://biteducation.github.io/">Site</a>.</small>
 <br><br>
-<sub><code>community</code></sub><br><a href="https://github.com/lics-unicamp/website"><b>lics-unicamp/website</b></a><br><small>Website of the UNICAMP cybersecurity league. <a href="https://www.lics.tec.br/">Site</a>.</small><br><br><a href="https://github.com/lics-unicamp/scoring_system"><b>lics-unicamp/scoring_system</b></a><br><small>Internal scoring system for league members. <a href="https://scoreboard.lics.tec.br/">Site</a>.</small>
+<sub><code>community</code></sub><br><a href="https://github.com/lics-unicamp/website"><b>lics-unicamp/website</b></a><br><small>Website of the UNICAMP cybersecurity league. <a href="https://www.lics.tec.br/">Site</a>.</small><br><br><a href="https://github.com/lics-unicamp/scoring_system"><b>lics-unicamp/scoring_system</b></a><br><small>Internal scoring system for league members.</small>
 <br><br>
 <sub><code>tools</code></sub><br><a href="https://github.com/no-distraction/no-distraction.github.io"><b>no-distraction</b></a><br><small>Calendar, tasks, notes and pomodoro on one screen. Offline, no account. <a href="https://no-distraction.github.io/">Site</a>.</small><br><br><a href="https://github.com/brennocm/aporte"><b>aporte</b></a><br><small>Portfolio backtesting with monthly contributions and rebalancing.</small><br><br><a href="https://github.com/brennocm/tiktok-unwall"><b>tiktok-unwall</b></a><br><small>Browser extension that removes TikTok's login wall.</small>
 <br><br>
